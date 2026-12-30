@@ -65,8 +65,9 @@ Aucun préambule. Aucune transition. Réponds directement avec le texte reformul
         'content-type': 'application/json',
       },
       body: JSON.stringify({
-        model: 'claude-haiku-4-5-20251001',
-        max_tokens: 2048,
+        model: 'claude-haiku-5-5',
+        thinking: { type: 'disabled' },
+        max_tokens: 2800,
         system: systemPrompt,
         messages: [{ role: 'user', content: userPrompt }],
       }),
